@@ -1,26 +1,35 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-accent: #1a5c3a;
+  --color-accent-mid: #2e7d52;
+  --color-accent-light: #d4ead9;
+  --color-ink: #0f1117;
+  --color-ink-2: #3d3e46;
+  --color-ink-3: #7a7b87;
+  --color-surface: #f5f4ef;
+  --color-surface-2: #edecea;
+
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+
+  --radius-card: 12px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --font-display: "DM Serif Display";
+    --font-sans: "Plus Jakarta Sans";
+    --font-mono: "DM Mono";
   }
-}
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    background-color: #f5f4ef;
+    color: #0f1117;
+  }
 }
